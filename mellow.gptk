@@ -1,0 +1,30 @@
+a = mouse_left
+b = esc
+x = p
+x = add_ctrl
+y = l
+y = add_ctrl
+l1 = left
+l1 = add_ctrl
+r1 = right
+r1 = add_ctrl
+l2 = f
+l2 = add_ctrl
+r2 = mouse_right
+start = enter
+back = tab
+
+up = up
+down = down
+left = left
+right = right
+
+left_analog_up = mouse_movement_up
+left_analog_down = mouse_movement_down
+left_analog_left = mouse_movement_left
+left_analog_right = mouse_movement_right
+right_analog_up = pageup
+right_analog_down = pagedown
+
+mouse_scale = 512
+mouse_delay = 16

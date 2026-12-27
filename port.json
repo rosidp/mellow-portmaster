@@ -1,0 +1,18 @@
+{
+  "version": 4,
+  "name": "mellow.zip",
+  "items": ["Mellow.sh", "mellow"],
+  "items_opt": [],
+  "attr": {
+    "title": "Mellow",
+    "porter": ["unofficial"],
+    "desc": "Distraction-free music player.",
+    "inst": "Put music files in the roms 'music' folder.",
+    "genres": ["other"],
+    "image": {},
+    "rtr": true,
+    "runtime": ["weston_pkg_0.2.squashfs"],
+    "reqs": [],
+    "arch": ["aarch64"]
+  }
+}
